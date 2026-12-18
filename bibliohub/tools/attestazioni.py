@@ -171,7 +171,7 @@ def genera_testo_email(contesto: dict, righe: pd.DataFrame) -> str:
 class WordPdfConverter:
     """
     Converte .docx in PDF usando un'istanza privata di Microsoft Word,
-    aperta una sola volta per tutto il lotto (non interferisce con Word già aperto).
+    aperta una sola volta per tutto il lotto.
     Va usata nello stesso thread in cui viene creata.
     """
 
